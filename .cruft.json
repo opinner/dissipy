@@ -1,0 +1,27 @@
+{
+  "template": "https://github.com/scientific-python/cookie",
+  "commit": "113bfd515a55969d8177b811e070b1bcd9a3dc51",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "Dissipy",
+      "org": "org",
+      "url": "https://github.com/opinner/Dissipy",
+      "full_name": "Ole Pinner",
+      "email": "ole.pinner@awi.de",
+      "project_short_description": "Dissipation rate time series from moored point measurements of velocity, T and S.",
+      "license": "MIT",
+      "backend": "hatch",
+      "docs": "mkdocs",
+      "vcs": true,
+      "__year": "2026",
+      "__project_slug": "dissipy",
+      "__type": "pure",
+      "__answers": "",
+      "__ci": "github",
+      "_template": "https://github.com/scientific-python/cookie",
+      "_commit": "113bfd515a55969d8177b811e070b1bcd9a3dc51"
+    }
+  },
+  "directory": null
+}
