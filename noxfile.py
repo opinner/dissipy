@@ -1,5 +1,3 @@
-#!/usr/bin/env -S uv run --script # noqa: EXE001
-
 # /// script
 # dependencies = ["nox>=2025.2.9"]
 # ///
