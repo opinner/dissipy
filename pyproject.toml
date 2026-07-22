@@ -30,7 +30,9 @@ classifiers = [
   "Typing :: Typed",
 ]
 dynamic = ["version"]
-dependencies = []
+dependencies = [
+    "pandas>=2.3.3",
+]
 
 [project.urls]
 Homepage = "https://github.com/opinner/Dissipy"
