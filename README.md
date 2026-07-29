@@ -1,5 +1,10 @@
 # Dissipy
 
+## Todo list
+
+- Documentation with example
+- (numerical) error calculation 
+
 [![Actions Status][actions-badge]][actions-link]
 [![Documentation Status][rtd-badge]][rtd-link]
 
