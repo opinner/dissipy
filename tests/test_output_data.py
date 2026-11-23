@@ -4,7 +4,6 @@ raise NotImplementedError
 from pathlib import Path
 
 import pandas as pd
-
 import pinner2026_jpo_code
 
 INTERIM_DATA_DIR: Path = pinner2026_jpo_code.DATA_DIR / "interim"
