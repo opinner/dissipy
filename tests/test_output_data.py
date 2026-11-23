@@ -1,13 +1,13 @@
 raise NotImplementedError
 
-# TODO
+# TODO change paths to test data set
 from pathlib import Path
 
 import pandas as pd
 import pinner2026_jpo_code
 
-INTERIM_DATA_DIR: Path = pinner2026_jpo_code.DATA_DIR / "interim"
-DERIVED_DATA_DIR: Path = pinner2026_jpo_code.DATA_DIR / "derived"
+INTERIM_DATA_DIR: Path = DATA_DIR / "interim"
+DERIVED_DATA_DIR: Path = DATA_DIR / "derived"
 
 
 def test_horizontal_kinetic_energy_output_all_moorings(dataframe_regression):

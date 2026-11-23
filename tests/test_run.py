@@ -1,4 +1,4 @@
-def test_run() -> None:
+from dissipy.dissipation_rate import dissipation_rates
 
 
 def load_data() -> dict:
@@ -13,11 +13,14 @@ def load_data() -> dict:
     for name, mooring in zip(names, list_of_moorings, strict=False):
         moorings[name] = mooring.set_index("time")
         print(mooring.location, list(mooring.columns))
-    
+
     return moorings
 
 
 def sanity_check_figures():
+    """
+    TODO: unfinished and only necessary for documentation
+    """
     cmap = plt.cm.viridis
     color_list = [cmap(i / number_of_moorings) for i in range(number_of_moorings)]
     color_list.append("xkcd:rose")
@@ -27,3 +30,21 @@ def sanity_check_figures():
 
     fig, ax = plt.subplots(1, figsize=(6, 3), layout="constrained")
     plt.ticklabel_format(axis="y", style="sci", scilimits=(0, 0), useMathText=True)
+
+
+def test_run() -> None:
+
+    data = load_test_data()
+    nsq = data["nsq"]
+    uv = data["uv"]
+    barotropic_energy = data["barotropic_energy"]
+    latitude = data["latitude"]
+
+    dissipation_rate_time_series = dissipation_rates(
+        nsq,
+        uv,
+        barotropic_energy,
+        latitude,
+    )
+
+    dissipation_rate_time_series.to_csv(DERIVED_DISSIP_FILE)
