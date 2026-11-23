@@ -152,6 +152,7 @@ extend-select = [
 ignore = [
   "PLR09",    # Too many <...>
   "PLR2004",  # Magic value used in comparison
+  "RET504",  # "unneccessary" variable assignements are kept for clarity
 ]
 # Uncomment if using a _compat.typing backport
 # typing-modules = ["dissipy._compat.typing"]
