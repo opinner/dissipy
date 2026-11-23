@@ -57,15 +57,15 @@ def cut_to_f_N_interval(freq, psd, f, N):
     return fN_freq, fN_psd
 
 
-def get_bathymetry_data(path="/media/sf_VM_Folder/data/bathymetry.mat"):
-    data = sio.loadmat(path)
-    # print(data.keys())
-    # print("\n")
-    lat = data["lat"]
-    lon = data["lon"]
-    z = data["z"]
+# def get_bathymetry_data(path="/media/sf_VM_Folder/data/bathymetry.mat"):
+#     data = sio.loadmat(path)
+#     # print(data.keys())
+#     # print("\n")
+#     lat = data["lat"]
+#     lon = data["lon"]
+#     z = data["z"]
 
-    return lat, lon, z
+#     return lat, lon, z
 
 
 # -------------------------------------------
