@@ -1,20 +1,35 @@
 # dissipy
 
-## Todo list
-
-- Documentation with example
-- (numerical) error calculation 
-
-[![Actions Status][actions-badge]][actions-link]
-[![Documentation Status][rtd-badge]][rtd-link]
-
 [![PyPI version][pypi-version]][pypi-link]
 [![Conda-Forge][conda-badge]][conda-link]
 [![PyPI platforms][pypi-platforms]][pypi-link]
 
+This package provides a method to derive time series of dissipation rates from moored measurements, 
+
+> [!WARNING]
+> The underlying theory is described in the **upcoming** publication *Surface-driven near-inertial waves determine the seasonal variability of bottom-near turbulence in the Weddell Sea Bottom Water Gravity Current*  by Pinner & Kanzow.
+> Because the publication is still under review, *dissipy* is also not yet final. Unused code is not yet fully cleaned up, breaking changes can occur at any time, and the documentation is not yet available.
+> An application of *dissipy* to in-situ data is documented in the [research code to the paper](https://github.com/opinner/pinner2027_JPO_code). A minimal working example will be added to the package documentation.
+
+
+## Todo list
+
+- [ ] Documentation with application examples
+- [ ] add numerical error/ uncertainty calculation 
+
+## Structure
+
+The development of this package follows the [Scientific Python Library Development Guide](https://learn.scientific-python.org/development/), with its structure based on the associated library template [cookie](https://github.com/scientific-python/cookie)
+
+## Status
+
+[![Actions Status][actions-badge]][actions-link]
+[![Documentation Status][rtd-badge]][rtd-link]
+
 [![GitHub Discussion][github-discussions-badge]][github-discussions-link]
 
 [![Coverage][coverage-badge]][coverage-link]
+
 
 <!-- prettier-ignore-start -->
 [actions-badge]:            https://github.com/opinner/Dissipy/actions/workflows/ci.yml/badge.svg
