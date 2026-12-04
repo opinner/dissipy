@@ -27,6 +27,11 @@
             "scheme": "url",
             "identifier": "https://github.com/opinner/dissipy",
             "relation": "isDerivedFrom"
+        },
+    {
+            "scheme": "url",
+            "identifier": "https://helmholtz.software/software/dissipy",
+            "relation": "isDescribedBy",
         }
     ]
 }
