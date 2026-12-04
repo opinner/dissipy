@@ -1,5 +1,7 @@
 # dissipy
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24840692.svg)](https://doi.org/10.5281/zenodo.24840692)
+
 [![PyPI version][pypi-version]][pypi-link]
 [![Conda-Forge][conda-badge]][conda-link]
 [![PyPI platforms][pypi-platforms]][pypi-link]
